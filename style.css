@@ -1,0 +1,302 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Trebuchet MS',sans-serif;
+    background:linear-gradient(
+        180deg,
+        #d9f7be,
+        #fef6d8
+    );
+    min-height:100vh;
+    color:#333;
+}
+
+header{
+    text-align:center;
+    padding:50px 20px;
+}
+
+h1{
+    font-size:3rem;
+    color:#2e7d32;
+}
+
+.map{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+    padding:40px;
+}
+
+.location{
+    background:white;
+    padding:20px;
+    border-radius:25px;
+    cursor:pointer;
+    transition:0.3s;
+    box-shadow:0 8px 20px rgba(0,0,0,0.1);
+}
+
+.location:hover{
+    transform:translateY(-5px);
+}
+
+.memory{
+   
+    display:none;
+    max-width:1200px;
+    width:95%;
+    margin:30px auto;
+    background:white;
+    padding:30px;
+    border-radius:20px;
+
+}
+
+.memory.active{
+    display:block;
+    opacity:1;
+    transform:translateY(0);
+}
+.memory img{
+    
+    border-radius:15px;
+    margin:15px 0;
+}
+
+footer{
+    text-align:center;
+    padding:50px;
+}
+.photo-reveal{
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    gap:25px;
+    flex-wrap:wrap;
+    margin-top:40px;
+}
+
+.memory-cover{
+    width:260px;
+    height:320px;
+
+    background:#d8f3dc;
+
+    border-radius:20px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    font-size:1.3rem;
+    cursor:pointer;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+
+    transition:.3s;
+}
+
+.memory-cover:hover{
+    transform:translateY(-5px);
+}
+
+.photo-card{
+    width:250px;
+
+    background:white;
+
+    padding:12px;
+
+    border-radius:15px;
+
+    box-shadow:0 12px 30px rgba(0,0,0,.15);
+
+    opacity:0;
+
+    transform:translateY(40px) scale(.8);
+
+    transition:all .8s ease;
+}
+
+.photo-card img{
+    width:95%;
+    border-radius:10px;
+}
+
+.photo-card p{
+    margin-top:10px;
+    text-align:center;
+}
+
+.photo-card.show{
+    opacity:1;
+    transform:translateY(0) scale(1);
+}
+
+.completion{
+    width:100%;
+    text-align:center;
+    font-size:1.4rem;
+    margin-top:20px;
+    opacity:0;
+    transition:1s;
+}
+
+.completion.show{
+    opacity:1;
+}
+.photos-container{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+#mute-container{
+    position:fixed;
+    bottom:20px;
+    left:20px;
+    z-index:99999;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+#mute-hint{
+
+    background:white;
+
+    padding:6px 10px;
+
+    border-radius:12px;
+
+    margin-bottom:8px;
+
+    font-size:12px;
+
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+
+    opacity:.9;
+}
+
+#mute-btn{
+    width:45px;
+    height:45px;
+    cursor:pointer;
+}
+
+#mute-btn img{
+    width:100%;
+    height:100%;
+    object-fit:contain;
+}
+
+#mute-btn:hover{
+    transform:scale(1.1);
+}
+#music-hint{
+    position:fixed;
+    bottom:100px;
+    left:20px;
+    background:white;
+    padding:10px 15px;
+    border-radius:12px;
+    box-shadow:0 10px 20px rgba(0,0,0,0.1);
+    font-size:14px;
+    opacity:0.9;
+}
+
+#credits-screen{
+
+    position:fixed;
+
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    background:black;
+
+    color:white;
+
+    display:none;
+
+    overflow:hidden;
+
+    z-index:100000;
+}
+
+.credits-content{
+
+    position:absolute;
+
+    width:100%;
+
+    text-align:center;
+
+    font-size:1.5rem;
+
+    animation:credits-roll 40s linear forwards;
+}
+
+@keyframes credits-roll{
+
+    from{
+        transform:translateY(100vh);
+    }
+
+    to{
+        transform:translateY(-120%);
+    }
+}
+
+#credits-screen h1{
+    color:#ffd54f;
+}
+
+#credits-screen h2{
+    margin:15px 0;
+}
+
+#final-reward{
+
+    display:none;
+
+    text-align:center;
+
+    margin:50px auto;
+
+    padding:30px;
+
+    background:white;
+
+    border-radius:25px;
+
+    max-width:500px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+}
+
+#final-reward button{
+
+    margin-top:15px;
+
+    padding:12px 24px;
+
+    border:none;
+
+    border-radius:15px;
+
+    cursor:pointer;
+
+    font-size:1rem;
+
+    background:#d8f3dc;
+}

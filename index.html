@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frog Quest 🐸</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+    <div id="music-hint">
+        🎵 Click first memory to start the journey
+    </div>
+    <div class="stars"></div>
+
+    <header>
+        <h1>🐸 გილოცავ ელენაჩკა 🐸</h1>
+        <p>A journey through our adventures</p>
+    </header>
+
+    <div class="map">
+
+        <div class="location" onclick="unlockMemory('memory1')">
+            🌱 First Meeting Pond
+        </div>
+
+        <div class="location" onclick="unlockMemory('memory2')">
+            🍄 Silly Forest
+        </div>
+
+        <div class="location" onclick="unlockMemory('memory3')">
+            🌈 Adventure Bridge
+        </div>
+
+        <div class="location" onclick="unlockMemory('memory4')">
+            🍰 Birthday Castle
+        </div>
+
+    </div>
+
+    <!-- MEMORY 1 -->
+    <div id="memory1" class="memory">
+
+        <h2>🌱 First Meeting Pond</h2>
+
+        <div class="photo-reveal" id="pond">
+
+            <div class="memory-cover">
+                🎒 Open Frog Backpack
+            </div>
+
+            <div class="photos-container">
+
+                <div class="photo-card">
+                    <img src="images/photo1.jpg">
+                    <p>ჩვენი პირველი ფოტო. უკვე ეტყობა რა გველის წინ...</p>
+                </div>
+
+                <div class="photo-card">
+                    <img src="images/photo11_25_01.18.jpg">
+                    <p>ეს ნამდვილი პირველი ფოტოა</p>
+                </div>
+
+                <div class="photo-card">
+                    <img src="images/photo111_11_25_18.jpg">
+                    <p>ყოველთვის ესთეტიურნი ვიყავით 💞</p>
+                </div>
+
+            </div>
+
+            <div class="completion">
+                🐸 Friendship XP +100
+            </div>
+
+        </div>
+    </div>
+
+    <!-- MEMORY 2 -->
+    <div id="memory2" class="memory">
+        <h2>🍄 Silly Forest</h2>
+
+        <div class="photo-reveal" id="pond">
+
+            <div class="memory-cover">
+                🎒 Open Frog Backpack
+            </div>
+
+            <div class="photos-container">
+
+                <div class="photo-card">
+                    <img src="images/photo1.jpg">
+                    <p>ჩვენი პირველი ფოტო. უკვე ეტყობა რა გველის წინ...</p>
+                </div>
+
+                <div class="photo-card">
+                    <img src="images/photo11_25_01.18.jpg">
+                    <p>ეს ნამდვილი პირველი ფოტოა</p>
+                </div>
+
+                <div class="photo-card">
+                    <img src="images/photo111_11_25_18.jpg">
+                    <p>ყოველთვის ესთეტიურნი ვიყავით 💞</p>
+                </div>
+
+            </div>
+
+            <div class="completion">
+                🐸 Friendship XP +100
+            </div>
+        </div>
+    </div>
+
+    <!-- MEMORY 3 -->
+    <div id="memory3" class="memory">
+        <h2>🌈 Adventure Bridge</h2>
+        <div class="photo-reveal" id="pond">
+
+            <div class="memory-cover">
+                🎒 Open Frog Backpack
+            </div>
+
+            <div class="photos-container">
+
+                <div class="photo-card">
+                    <img src="images/photo1.jpg">
+                    <p>ჩვენი პირველი ფოტო. უკვე ეტყობა რა გველის წინ...</p>
+                </div>
+
+                <div class="photo-card">
+                    <img src="images/photo11_25_01.18.jpg">
+                    <p>ეს ნამდვილი პირველი ფოტოა</p>
+                </div>
+
+                <div class="photo-card">
+                    <img src="images/photo111_11_25_18.jpg">
+                    <p>ყოველთვის ესთეტიურნი ვიყავით 💞</p>
+                </div>
+
+            </div>
+
+            <div class="completion">
+                🐸 Friendship XP +100
+            </div>
+        </div>
+    </div>
+
+    <!-- MEMORY 4 -->
+    <div id="memory4" class="memory">
+        <h2>🍰 Birthday Castle</h2>
+        <div class="photo-reveal" id="pond">
+
+            <div class="memory-cover">
+                🎒 Open Frog Backpack
+            </div>
+
+            <div class="photos-container">
+
+                <div class="photo-card">
+                    <img src="images/photo1.jpg">
+                    <p>ჩვენი პირველი ფოტო. უკვე ეტყობა რა გველის წინ...</p>
+                </div>
+
+                <div class="photo-card">
+                    <img src="images/photo11_25_01.18.jpg">
+                    <p>ეს ნამდვილი პირველი ფოტოა</p>
+                </div>
+
+                <div class="photo-card">
+                    <img src="images/photo111_11_25_18.jpg">
+                    <p>ყოველთვის ესთეტიურნი ვიყავით 💞</p>
+                </div>
+
+            </div>
+
+            <div class="completion">
+                🐸 Friendship XP +100
+                ✨ QUEST COMPLETE ✨
+
+                Loading final reward...
+            </div>
+        </div>
+    </div>
+    <div id="final-reward">
+
+        <h2>🏆 Quest Complete!</h2>
+
+        <p>
+            You discovered every memory.
+        </p>
+
+        <button onclick="showCredits()">
+            🎬 Watch End Credits
+        </button>
+
+    </div>
+    <footer>
+        Made with love ❤️ and frogs 🐸
+    </footer>
+
+
+
+
+    <audio id="bgm" loop>
+        <source src="music/Frozen_-_Let_It_Go__Nordic_Mix_.mp3" type="audio/mp3">
+
+
+    </audio>
+
+    <div id="mute-container">
+
+        <div id="mute-hint">
+            🔊 Mute / Unmute
+        </div>
+
+        <div id="mute-btn">
+            <img id="mute-icon" src="music/sound-on.png">
+        </div>
+
+    </div>
+
+    <div id="credits-screen">
+
+        <div class="credits-content">
+
+            <h1>🎬 The End 🎬</h1>
+
+            <br><br>
+
+            <p>Starring</p>
+            <h2>👑 Elene</h2>
+
+            <br><br>
+
+            <p>Chaos Manager</p>
+            <h2>🐸 Tamar</h2>
+
+            <br><br>
+
+            <p>Special Guest</p>
+            <h2>🐸 Frog</h2>
+
+            <br><br>
+
+            <p>Supporting Actors</p>
+            <h2>☕ Coffee</h2>
+            <h2>📸 Random Photos</h2>
+            <h2>😂 Bad Decisions</h2>
+
+            <br><br>
+
+            <p>Written by</p>
+            <h2>Years of Friendship</h2>
+
+            <br><br>
+
+            <p>Produced by</p>
+            <h2>Too Many Memories Studios</h2>
+
+            <br><br><br>
+
+            <h1>❤️ Thank You For Being My Friend ❤️</h1>
+
+            <br><br><br>
+
+            <h2>🐸 Happy Birthday 🐸</h2>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+
+
+</html>
