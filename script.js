@@ -27,7 +27,7 @@ function unlockMemory(id){
     document.getElementById(id).style.display = "block";
     completedMemories.add(id);
 
-if(completedMemories.size >= 4){
+if(completedMemories.size >= 6){
 
     document.getElementById("final-reward")
         .style.display = "block";
